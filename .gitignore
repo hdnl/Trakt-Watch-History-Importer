@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# User data
+watchlist.txt
+slug_overrides.txt
+
+# OS
+.DS_Store

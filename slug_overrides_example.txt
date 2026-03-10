@@ -1,0 +1,14 @@
+# Slug overrides for titles that Trakt search gets wrong.
+# Format: Title = trakt-slug
+#     or: Title (movie) = trakt-slug
+#     or: Title (show) = trakt-slug
+#
+# Find the correct slug from the Trakt URL:
+#   https://trakt.tv/shows/the-sopranos  →  the-sopranos
+#   https://trakt.tv/movies/men-2022     →  men-2022
+
+Silo (show) = silo
+The Sopranos (show) = the-sopranos
+Men (movie) = men-2022
+Rome (show) = rome
+Oz (show) = oz

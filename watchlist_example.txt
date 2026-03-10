@@ -1,0 +1,25 @@
+# Example watchlist for trakt_import.py
+# Lines starting with # are comments.
+# Month headers must be "Month YYYY" format.
+
+December 2023
+In Bruges
+Parasite
+Arrested Development
+
+January 2024
+White Lotus, Season 1
+Poor Things
+Living (2022)
+Society of the Snow (unfinished)
+
+February 2024
+Burn After Reading
+Tokyo Vice, Season 1
+Veep, Episodes 1-3
+
+March 2024
+Breaking Bad, Seasons 1-3
+The Gift (2015)
+Watchmen Animated [movie]
+Dark Winds, Season 1, Episodes 1-2
